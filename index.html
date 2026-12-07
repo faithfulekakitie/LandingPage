@@ -2,32 +2,66 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=
+    <meta name="viewport" content="width=device-width
     , initial-scale=1.0">
-    <title>Document</title>
+    <title>Faithful's Personal Page</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <header>
-        <nav></nav>
+    <nav class="navbar">
+    <a href="#" class="logo">Faithful</a>
+    <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    </nav>
     </header>
-    Hello Beautiful World
 
     <main>
-        <section>
+        <section id="about">
             <h1>Hello, I am Faithful. Nice to meet you.</h1>
+        </section>
+
+        <section id="work">
+            <h2>My Work</h2>
+            <article class="card">
+                <img src="summer.webp" alt="A picture of a beach in the summer time with clouds" class="card-img">
+                <span class="badge">First time at the beach</span>
+                <h3>Its a great photo</h3>
+                <p>First responsive page, isnt it cool?</p>
+                <a href="#" class="btn">View Project</a>
+            </article>
+        </section>
+
+
+        <section id="contact">
             <h2>Contact me</h2>
-            <form>
+            <form class="contact-form">
                 <label for="Name">Name:</label>
-                <input id="Name" type="text" required><br>
+                <input id="Name" name="name" type="text" required><br>
+
                 <label for="Email">Email:</label>
-                <input id="Email" type="email" required><br>
+                <input id="Email" name="email" type="email" required><br>
+                
+                <label for="Subject">Subject:</label>
+                <select id="Subject" name="subject" required>
+                    <option value="" >-- Choose a subject --</option>
+                    <option value="Inquiry">Inquiry</option>
+                    <option value="Comment">Comment</option>
+                </select><br>
+
                 <label for="Message">Message:</label>
-                <textarea id="Message" required></textarea>
+                <textarea id="Message" name="message" required></textarea>
+
                 <button type=submit>Send me a message</button>
             </form>  
                
         </section>
-        <img src="summer.webp" alt="A picture of a beach in the summer time with clouds" width="400">
+        
         
     </main>
 </body>
