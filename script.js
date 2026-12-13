@@ -48,3 +48,21 @@ function renderProjects(list) {
 }
 
 renderProjects(myProjects);
+
+const searchBox = document.querySelector("#search-input");
+
+searchBox.addEventListener("input", (e) => {
+    const query = e.target.value.toLowerCase();
+    console.log("Searching for:", query);
+
+    const results = myProjects.filter((project) =>{
+        return (
+            project.title.toLowerCase().includes(query) ||
+            project.category.toLowerCase().includes(query) ||
+            project.description.toLowerCase().includes(query)
+        );
+    });
+
+    console.log("Matches found:", results.length);
+    renderProjects(results);
+});
