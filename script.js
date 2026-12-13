@@ -24,3 +24,27 @@ const myProjects =[
 ];
 
 console.table(myProjects);
+
+const container = document.querySelector("#project-grid");
+
+function renderProjects(list) {
+    container.innerHTML ="";
+
+    if (list.length === 0){
+        container.innerHTML = `<p class= "no-results">No matching projects found. </p>`;
+        return;
+    }
+    list.forEach((project) => {
+        container.innerHTML += `
+        <article class="card">
+        <img src="${project.imageURL}" alt="${project.title}" class="card-img">
+        <span class="badge">${project.category}</span>
+        <h3>${project.title}</h3>
+        <p>${project.description}</p>
+        <a href="${project.link}" class="btn">View My Projects</a>
+        </article>        
+        `;
+    });
+}
+
+renderProjects(myProjects);
