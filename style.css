@@ -4,6 +4,16 @@ body {
     padding: 20px;
 }
 
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.section-title {
+    text-align: center;
+    margin-top: 40px;
+}
+
 
 .navbar{
     display: flex;
@@ -14,22 +24,49 @@ body {
     padding: 15px;
 }
 
+.logo{
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: white;
+    text-decoration: none;
+}
+
 .nav-links {
     display: flex;
+    flex-wrap: wrap;
     gap: 20px;
     list-style: none;
     margin: 0;
     padding: 0;
 }
 
-.nav-links a:hover {
-    color:blue
+.nav-link {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 10px;
+    border-radius: 5px;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-link:hover {
+    background-color: white;
+    color:blue;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 320px));
+    justify-content: center;
+    gap: 25px;
 }
 
 .card {
     display: grid;
+    grid-template-columns: 1fr;
     gap: 10px;
     max-width: 320px;
+    margin: 0 auto;
     padding: 15px;
     border: 1px solid slategrey;
     box-shadow:0 4px 8px rgb(0, 197, 211);
@@ -41,15 +78,95 @@ body {
 }
 
 .card-img{
+    grid-row: 1;
+    grid-column: 1;
     width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: cover;
+    border-radius: 5px;
 }
 
-.contact-form{
+.badge {
+    grid-row: 1;
+    grid-column: 1;
+    align-self: start;
+    justify-self: start;
+    margin: 10px;
+    padding: 4px 10px;
+    background-color: rgb(0, 197, 211);
+    color: white;
+    font-size: 0.8rem;
+    font-weight: bold;
+    border-radius: 20px;
+}
+
+.btn {
+    justify-self: start;
+    align-self: end;
+    padding: 8px 16px;
+    background-color: rgb(0, 197, 211);
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+}
+
+.btn:hover {
+    background-color: blue;
+}
+   
+.contact-form {
     display: grid;
     gap: 10px;
     max-width: 400px;
+    margin: 0 auto;
+}
+
+.form-group {
+    display: grid;
+    gap: 5px;
+}
+
+input,
+select,
+textarea {
+    padding: 8px;
+    font: inherit;
+    border: 1px solid slategrey;
+    border-radius: 5px;
 }
 
 input:focus, select:focus, textarea:focus{
     outline: 2px solid blue;
+}
+
+.nav-link:focus-visible,
+.btn:focus-visible {
+    outline: 2px solid blue;
+    outline-offset: 2px;
+}
+
+footer {
+    text-align: center;
+    margin-top: 40px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 10px;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
 }

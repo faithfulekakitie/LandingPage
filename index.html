@@ -6,63 +6,94 @@
     , initial-scale=1.0">
     <title>Faithful's Personal Page</title>
     <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
 </head>
 
 <body>
-    <header>
+    <header class="site-header">
     <nav class="navbar">
     <a href="#" class="logo">Faithful</a>
     <ul class="nav-links">
-        <li><a href="#about">About</a></li>
-        <li><a href="#work">Work</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#contact">Contact</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
     </ul>
     </nav>
     </header>
 
     <main>
         <section id="about">
-            <h1>Hello, I am Faithful. Nice to meet you.</h1>
+            <h1 class="section-title">About Me</h1>
+            <article  class="card">
+                <img src="about me.jpg" alt="a photo showing about me with an arrow pointing downwards" class="card-img">
+                <span class="badge">Lets get to know me</span>
+                <h2>Hello, I am Faithful. Nice to meet you.</h2>
+                <p>I am a Agile certified Business Analyst with CSM, CSPO and SAFe 6.0 Certification with a passion for building clean and responsive webpages</p>
+                <a href="#work" class="btn">View My Work</a>
+            </article>
         </section>
 
         <section id="work">
-            <h2>My Work</h2>
+            <h2 class="section-title">My Work</h2>
+            <div class="card-grid">
             <article class="card">
                 <img src="summer.webp" alt="A picture of a beach in the summer time with clouds" class="card-img">
-                <span class="badge">First time at the beach</span>
-                <h3>Its a great photo</h3>
-                <p>First responsive page, isnt it cool?</p>
-                <a href="#" class="btn">View Project</a>
+                <span class="badge">HTML, CSS and JS</span>
+                <h3>Responsive Page- Sample 1</h3>
+                <p>My first responsive page desgined with the works- flexbox, CSS Grid and HTML structure</p>
+                <a href="#skills" class="btn">View My Projects</a>
+            </article>
+        </section>
+
+        <section id="skills">
+            <h2 class="section-title">Skills</h3>
+            <article class="card">
+                <img src="download.jpg" alt="A picture showing two hands holding a card that has a light bulb and has Skills written on it" class="skills-img">
+                <span class="badge">Core Competencies  </span>
+                <h3>Analysis and Agile Delivery</h3>
+                <p>Experienced in requirements gathering, business analysis, writing User Stories and defining acceptance criteria</p>
+                <a href="#contact" class="btn">Get in Touch</a>
             </article>
         </section>
 
 
         <section id="contact">
-            <h2>Contact me</h2>
+            <h2 class="section-title">Contact me</h2>
             <form class="contact-form">
+                <div class="form-group">
                 <label for="Name">Name:</label>
                 <input id="Name" name="name" type="text" required><br>
-
+                </div>
+                
+                <div class="form-group">
                 <label for="Email">Email:</label>
                 <input id="Email" name="email" type="email" required><br>
-                
+                </div>
+
+                <div class="form-group">
                 <label for="Subject">Subject:</label>
                 <select id="Subject" name="subject" required>
                     <option value="" >-- Choose a subject --</option>
                     <option value="Inquiry">Inquiry</option>
                     <option value="Comment">Comment</option>
                 </select><br>
+                </div>
 
+                <div class="form-group">
                 <label for="Message">Message:</label>
                 <textarea id="Message" name="message" required></textarea>
+                </div>
 
-                <button type=submit>Send me a message</button>
+                <button type=submit class="btn">Send me a message</button>
             </form>  
                
         </section>
         
         
     </main>
+    <footer>
+        <p>Made in Dec 2026 by Faithful. All rights reserved.</p>
+    </footer>
 </body>
 </html>
